@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/f7AQtfoBW1I
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // ============================================================================
 //  PengukurTorsiMotorDcStrainGauge.ino — Pengukur Torsi Motor DC
 //  (ESP32 + Strain Gauge BF350-3AA + HX711 + LCD I2C)
